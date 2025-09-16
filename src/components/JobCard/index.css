@@ -1,0 +1,94 @@
+.jobs-structur {
+  width: 500px;
+}
+
+.list-items2 {
+  list-style: none;
+  margin-bottom: 10px;
+  background-color: #202020;
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.link {
+  text-decoration: none;
+}
+.company-logo {
+  height: 60px;
+  width: 60px;
+  margin-right: 10px;
+}
+
+.title {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-family: 'Roboto';
+  color: #fff;
+}
+
+.star {
+  color: #fbbf24;
+  margin-right: 5px;
+}
+
+.about-company {
+  display: flex;
+  color: #fff;
+}
+.tsp-ctn {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+
+.rating-ctn {
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.location-ctn {
+  display: flex;
+  flex-direction: row;
+  color: #fff;
+}
+
+.location-ctn1 {
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+  color: #fff;
+}
+
+.icons {
+  margin-right: 5px;
+  color: #fff;
+}
+
+.package {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  color: #fff;
+  width: 100%;
+}
+
+.hr-line {
+  color: #fff;
+}
+
+.Description-title {
+  color: #fff;
+  font-size: 25px;
+  font-family: 'Roboto';
+  font-weight: 400;
+}
+
+.description-heading {
+  padding-top: 5px;
+  color: #fff;
+  font-size: 16px;
+  font-family: 'Roboto';
+  padding-left: 8px;
+}
